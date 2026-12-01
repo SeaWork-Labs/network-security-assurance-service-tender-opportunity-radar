@@ -1,0 +1,19 @@
+display_name: "网络安全保障服务招投标商机雷达"
+display_name_en: "Network Security Assurance Service Tender Opportunity Radar"
+short_description: "发现网络安全保障服务招投标线索，核验保障范围与值守要求"
+description: "查询以网络安全保障服务为标的的招标、中标及采购意向公告，覆盖重大活动与重要时期网络安全保障（重保）、护网行动防守与值守、7×24 安全监测预警与 SOC 运营托管、驻场安全服务、应急响应与事件处置、攻防演练与红蓝对抗支撑、重要信息系统与关键信息基础设施安全保障；保障时段与周期、值守人数与驻场要求、监测范围与资产清单、SLA 与响应时限、团队资质与人员证书、保密审查、应急处置与演练要求、验收考核及金额口径以公告及采购文件原文为准，不预设服务等级与人员配置。默认全国近30个自然日第1页，按需核验保障范围与金额口径，分析默认近6个月有限样本。区分重保与护网值守、常态化安全运营托管、应急响应与评估加固专项服务；安全设备与软件供货、安全平台建设集成、等保测评与密评、通用网络建设、物理安保与安保安防工程不自动纳入。整包总额不等于保障服务分项金额，不索取涉密资产清单、网络拓扑、漏洞细节、账号密钥与攻击样本。关键词命中不等于确定商机或投标资格。"
+default_prompt: "使用 $network-security-assurance-service-tender-opportunity-radar 查找网络安全保障服务招投标商机，并依据公告核验保障时段与周期、值守人数与驻场要求、监测范围与资产清单、SLA 与响应时限、团队资质与保密要求、验收考核及金额口径。"
+examples_zh:
+  - "查全国近30天网络安全保障服务与重保值守招标公告，先看第1页。"
+  - "核验这份招标是否明确写出保障时段与周期、值守人数与驻场要求、监测范围与资产清单、SLA 与响应时限、团队资质与保密要求、验收考核及金额口径。"
+  - "分析近6个月网络安全保障服务招投标公告的地区分布，区分重保与护网值守、常态化安全运营托管、应急响应与评估加固专项服务，说明样本范围与限制。"
+examples_en:
+  - "Find cybersecurity assurance service and major-event protection tender notices nationwide from the last 30 days and show the first page."
+  - "Verify whether this tender states the assurance window, staffing and on-site requirements, monitoring scope and asset list, SLAs and response times, team qualifications, confidentiality terms, acceptance criteria and price basis."
+  - "Analyze the regional distribution of cybersecurity assurance service tenders over the last six months, separating major-event protection, managed security operations, and emergency or assessment services, and state the sample limits."
+interface:
+  display_name: "网络安全保障服务招投标商机雷达"
+  short_description: "发现网络安全保障服务招投标线索，核验保障范围与值守要求"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $network-security-assurance-service-tender-opportunity-radar 查找并核验网络安全保障服务招投标商机。"
